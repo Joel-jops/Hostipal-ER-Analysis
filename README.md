@@ -66,7 +66,7 @@ analyses documented in the project report.
 
 ### 1. Patient Volume by Day
 
-![Patient volume by day](assets/patient_volume_by_day.png)
+![Patient volume by day](patient_volume_by_day.png)
 
 ### 2. Patient Volume by Hour
 
