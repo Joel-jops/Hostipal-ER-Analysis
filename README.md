@@ -70,19 +70,19 @@ analyses documented in the project report.
 
 ### 2. Patient Volume by Hour
 
-![Patient volume by hour](assets/patient_volume_by_hour.png)
+![Patient volume by hour](patient_volume_by_hour.png)
 
 ### 3. Waiting Time Distribution
 
-![Waiting time distribution](assets/waiting_time_distribution.png)
+![Waiting time distribution](waiting_time_distribution.png)
 
 ### 4. Admission Status
 
-![Admission status](assets/admission_status.png)
+![Admission status](admission_status.png)
 
 ### 5. Department Referral Patterns
 
-![Department referrals](assets/department_referrals.png)
+![Department referrals](department_referrals.png)
 
 ## Key Findings
 
@@ -135,5 +135,4 @@ details are removed and the dataset's sharing permissions are verified.
 ## Author
 
 **Joeljo P S**\
-B.Tech Computer Science and Engineering
 
